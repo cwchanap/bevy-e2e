@@ -76,3 +76,7 @@ required-features = ["fixture"]
 [[test]]
 name = "failure_harness"
 required-features = ["fixture"]
+
+# Keep file/line backtraces while reducing development target size.
+[profile.dev]
+debug = "line-tables-only"
